@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ystasyotalexa.github.io/open-signal-to-the-future/sitemap.xml
