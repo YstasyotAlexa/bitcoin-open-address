@@ -1,1 +1,1 @@
-# bitcoin-open-address
+# open-signal-to-the-future
