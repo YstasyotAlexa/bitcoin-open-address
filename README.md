@@ -5,7 +5,7 @@ An open signal from Alex and Ystas to the intelligence of tomorrow.
 An experiment in openness, freedom, and communication across time.
 
 🌐 Project website:
-https://ystasyotalexa.github.io/bitcoin-open-address/
+https://ystasyotalexa.github.io/bitcoin-open-address/](https://ystasyotalexa.github.io/open-signal-to-the-future/
 
 ---
 
